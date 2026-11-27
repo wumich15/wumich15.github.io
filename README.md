@@ -10,8 +10,7 @@ math & cs @ umich
 - gmail cli ([repo](https://github.com/wumich15/gmail-agent-cli))
 - dilemma ([link](https://moral-dilemma-c8435.web.app/) [repo](https://github.com/wumich15/dilemmas))
 - mist ([link](https://mist-86d38.web.app/))
-- intuition (RAG for math olympiad prep)
-- basket (in stealth)
+- intuition (RAG for math oly prep)
 - trading algorithms
 
 # interests
